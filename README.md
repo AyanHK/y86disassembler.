@@ -1,6 +1,6 @@
 # y86disassembler.
 C program that disassembles Y86-64 machine code from a text file into readable assembly instructions
- It reads lines of Y86-64 machine code as hex text, decodes each instruction and prints the matching assembly. It was built for my university computer systems coursework, which had three tasks. This repo covers Task 1.
+ It reads lines of Y86-64 machine code as hex text, decodes each instruction and prints the matching assembly. It was built for my university computer systems coursework, which had three tasks. This repo covers Task 1,2 and 3 where we decode binary patterns in task 1 and task 2. Task 3 is capable of decoding entire binary programs .
 
 ## How it works
 1. Reads the input file line by line. The default is `test1.txt`, or you can pass a file name as an argument.
