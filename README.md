@@ -54,6 +54,8 @@ gcc -o y86disasm y86disasm-task1.c
 Input:  30F20A00000000000000
 Output: irmovq $10, %rdx
 ```
-
-`
+Author:
+Ayan Hassan 
+Linked in :linkedin.com/in/ayan-hassan-kango-173899257 
+Github:github.com/AyanHK
 
